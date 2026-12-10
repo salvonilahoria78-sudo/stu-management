@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student management </title>
+    <style src="style.css" defer></style>
+     <script src="stu.js" defer ></script>
+</head>
+
+<body>
+    <h1>Student Information & Result Management System</h1>
+    <h2>Student Information</h2>
+
+    <form id="studentForm">
+
+        <label>Student Name:</label>
+        <input type="text" id="studentName" placeholder="Enter Student Name">
+
+        <br><br>
+
+        <label>Student Age:</label>
+        <input type="number" id="studentAge" placeholder="Enter Student Age">
+
+        <br><br>
+
+        <label>Course Name:</label>
+        <input type="text" id="courseName" placeholder="Enter Course Name">
+
+        <br><br>
+
+        <label>Email Address:</label>
+        <input type="email" id="email" placeholder="Enter Email">
+
+        <br><br>
+
+        <label>Phone Number:</label>
+        <input type="tel" id="phone" placeholder="Enter Phone Number">
+
+        <br><br>
+
+        <label>Attendance Percentage:</label>
+        <input type="number" id="attendance" placeholder="Enter Attendance">
+
+        <label>Enrollment Status:</label>
+
+        <select id="enrollmentStatus">
+            <option value="">Select Status</option>
+            <option value="Enrolled">Enrolled</option>
+            <option value="Not Enrolled">Not Enrolled</option>
+        </select>
+
+        <br><br>
+        <h2>Subject Marks</h2>
+
+        <label>HTML:</label>
+        <input type="number" id="htmlMarks" placeholder="Enter HTML Marks">
+
+        <br><br>
+
+        <label>CSS:</label>
+        <input type="number" id="cssMarks" placeholder="Enter CSS Marks">
+
+        <br><br>
+
+        <label>JavaScript:</label>
+        <input type="number" id="jsMarks" placeholder="Enter JavaScript Marks">
+
+        <br><br>
+
+        <label>React:</label>
+        <input type="number" id="reactMarks" placeholder="Enter React Marks">
+
+        <br><br>
+
+        <label>Database:</label>
+        <input type="number" id="databaseMarks" placeholder="Enter Database Marks">
+
+        <br><br>
+
+        <button type="button" id="generateBtn">Generate Result</button>
+
+    </form>
+    <h2>Student Result</h2>
+
+<div id="result">
+    <p>Student result will appear here.</p>
+</div>
+
+</body>
+
+</html>
